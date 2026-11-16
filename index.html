@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Daily Basket</title>
+  <title>The Daily Basket | Grocery, Beauty & Wellness Essentials</title>
   <style>
     :root {
       --bg-dark: #0f172a;
@@ -43,13 +43,12 @@
     .page-section.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* --- HOME PAGE HERO (Using Your Custom Uploaded Image) --- */
+    /* --- HOME PAGE HERO --- */
     .hero {
       position: relative; 
       padding: 7rem 2rem 5rem 2rem; 
       text-align: center;
       border-bottom: 1px solid var(--border-color);
-      /* Points to the hero-bg.jpg file you upload to GitHub */
       background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.95)), url('./hero-bg.jpg') center/cover no-repeat;
     }
 
@@ -58,27 +57,27 @@
       z-index: 3; 
     }
 
-    .hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.1; max-width: 800px; margin-left: auto; margin-right: auto; }
+    .hero h1 { font-size: 3.3rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.15; max-width: 880px; margin-left: auto; margin-right: auto; }
     .hero h1 span { color: var(--accent-gold); }
-    .hero p { color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto; }
+    .hero p { color: var(--text-muted); font-size: 1.2rem; max-width: 650px; margin: 0 auto 2rem auto; }
     .hero-btn {
       background: var(--accent-green); color: #fff; border: none; padding: 1rem 2rem;
       border-radius: 8px; font-weight: 700; font-size: 1.1rem; cursor: pointer; transition: background 0.2s; margin-bottom: 4rem;
     }
     .hero-btn:hover { background: #059669; }
 
-    /* Feature Boxes */
+    /* Feature Boxes (3 Columns) */
     .feature-boxes {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 900px; margin: 0 auto; text-align: left;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; max-width: 1150px; margin: 0 auto; text-align: left;
     }
-    @media (max-width: 768px) { .feature-boxes { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .feature-boxes { grid-template-columns: 1fr; } }
     .feature-box {
       background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(10px); border: 1px solid var(--border-color);
       padding: 2rem; border-radius: 12px; transition: transform 0.2s;
     }
     .feature-box:hover { transform: translateY(-5px); border-color: var(--accent-gold); }
-    .feature-box h3 { color: var(--accent-gold); font-size: 1.5rem; margin-bottom: 1rem; }
-    .feature-box p { color: var(--text-muted); font-size: 1rem; line-height: 1.6; }
+    .feature-box h3 { color: var(--accent-gold); font-size: 1.4rem; margin-bottom: 1rem; }
+    .feature-box p { color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; }
 
     /* --- ABOUT SECTION --- */
     .about-container { max-width: 800px; margin: 4rem auto; padding: 0 2rem; text-align: center; }
@@ -156,19 +155,23 @@
       
       <!-- Hero Content -->
       <div class="hero-content">
-        <h1>Premium Grocery & Household Essentials <span>Curated Daily</span></h1>
-        <p>Elevating your pantry with the finest long-shelf-life goods, artisan household care, and boutique brands sourced globally.</p>
+        <h1>Grocery, Beauty & Wellness Essentials <span>Curated Daily</span></h1>
+        <p>Elevating your daily routine with the finest pantry staples, clean skincare and personal care, and thoughtfully crafted household goods.</p>
         <button class="hero-btn" onclick="switchPage('brands')">Explore Our Selection</button>
 
         <!-- Feature Boxes -->
         <div class="feature-boxes">
           <div class="feature-box">
             <h3>Curated Grocery</h3>
-            <p>We source the finest shelf-stable pantry essentials. From single-origin olive oils and artisan pastas to vibrant spices, grains, and pulses, every item is selected for superior quality and exceptional taste.</p>
+            <p>We source the finest shelf-stable pantry essentials. From single-origin olive oils and artisan pastas to vibrant spices, grains, and specialty snacks, every item is selected for superior quality and taste.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Beauty & Personal Care</h3>
+            <p>Discover boutique skincare, restorative haircare, and daily wellness staples. We partner with clean, results-driven brands formulated with safe, effective ingredients for everyday self-care.</p>
           </div>
           <div class="feature-box">
             <h3>Household Essentials</h3>
-            <p>Elevate your daily routines with our collection of high-end home care goods. Discover thoughtfully crafted, beautifully designed products that bring a touch of luxury to your living space.</p>
+            <p>Elevate your home routines with our collection of high-end, low-toxicity home care goods. Thoughtfully crafted, beautifully designed products that bring everyday quality to your living space.</p>
           </div>
         </div>
       </div>
@@ -180,9 +183,9 @@
     <section class="about-container">
       <h2>Our Story</h2>
       <div class="about-text">
-        <p>Established in 2026, The Daily Basket was born out of a simple desire: to make premium, boutique pantry staples and high-end household care products accessible to the local community in Toronto. We believe that the items you use every day—from the oil you cook with to the soap you use—should bring a touch of luxury and quality to your routine.</p>
+        <p>Established in 2026, The Daily Basket was born out of a simple desire: to make boutique pantry staples, clean beauty and personal care, and high-end household products accessible to customers across Canada. We believe that the items you reach for every day—from the oil you cook with to the skincare and home goods on your shelf—should bring dependable quality to your routine.</p>
         <br>
-        <p>We focus exclusively on long-shelf-life goods, partnering directly with incredible producers who prioritize quality, ethical sourcing, and exceptional craftsmanship over mass production.</p>
+        <p>We focus on shelf-stable grocery, clean beauty, haircare, wellness, and home essentials, partnering with trusted distributors and independent producers who prioritize ingredient integrity, safety, and craftsmanship over mass-market filler.</p>
       </div>
     </section>
   </main>
@@ -190,10 +193,55 @@
   <!-- BRANDS PAGE -->
   <main id="brands" class="page-section">
     <div class="brands-container">
-      <h2>Curated Artisan Brands</h2>
-      <p>Discover our selection of premium pantry staples and household goods.</p>
+      <h2>Curated Artisan & Boutique Brands</h2>
+      <p>Discover our selection of specialty pantry staples, clean beauty & personal care, and household essentials.</p>
       
       <div class="brand-grid">
+        <!-- Beauty, Haircare & Personal Wellness Brands -->
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/cocokind.com" alt="Cocokind" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Cocokind</span>
+          <div class="brand-label">Cocokind</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/versedskin.com" alt="Versed" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Versed</span>
+          <div class="brand-label">Versed Skincare</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/threeshipsbeauty.com" alt="Three Ships" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Three Ships</span>
+          <div class="brand-label">Three Ships Beauty</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/odelebeauty.com" alt="Odele" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Odele</span>
+          <div class="brand-label">Odele Beauty</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/aphogee.com" alt="ApHogee" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">ApHogee</span>
+          <div class="brand-label">ApHogee</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/cnd.com" alt="CND" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">CND</span>
+          <div class="brand-label">CND Nail Care</div>
+        </div>
+
+        <!-- Existing Pantry & Household Brands -->
         <div class="brand-card">
           <div class="brand-image-wrapper">
             <img src="https://api.companyenrich.com/logo/brightland.co" alt="Brightland" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
@@ -318,7 +366,7 @@
         <!-- Info Column -->
         <div class="contact-info">
           <h2>Get in Touch</h2>
-          <p>Whether you're a customer with a question or a brand looking for a retail partner in Toronto, we would love to hear from you.</p>
+          <p>Whether you're a customer with a question or a brand or distributor looking for a retail partner in Toronto, we would love to hear from you.</p>
           
           <div class="info-block">
             <div class="info-icon">📍</div>
@@ -419,23 +467,20 @@
     }
 
     function submitForm(e) {
-      e.preventDefault(); // Stop the page from refreshing
+      e.preventDefault();
       
       let myForm = e.target;
       let formData = new FormData(myForm);
 
-      // Send the data to Netlify in the background
       fetch("/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(formData).toString()
       })
       .then(() => {
-        // Show success message and clear form
         document.getElementById('success-msg').style.display = 'block';
         myForm.reset();
         
-        // Hide message after 5 seconds
         setTimeout(() => {
           document.getElementById('success-msg').style.display = 'none';
         }, 5000);
