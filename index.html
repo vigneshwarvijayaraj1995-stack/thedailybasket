@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Daily Basket | Grocery, Beauty & Wellness Essentials</title>
+  <title>The Daily Basket | Everyday Essentials, Pantry, Pet & Home Goods</title>
   <style>
     :root {
       --bg-dark: #0f172a;
@@ -31,7 +31,7 @@
     nav { display: flex; gap: 2rem; align-items: center; }
     nav a { color: var(--text-muted); font-weight: 500; transition: color 0.2s; }
     nav a:hover, nav a.active { color: var(--accent-gold); }
-    
+
     .nav-btn {
       background: transparent; border: 1px solid var(--text-muted); color: var(--text-muted);
       padding: 0.5rem 1.25rem; border-radius: 9999px; font-weight: 600; transition: all 0.2s;
@@ -45,8 +45,8 @@
 
     /* --- HOME PAGE HERO --- */
     .hero {
-      position: relative; 
-      padding: 7rem 2rem 5rem 2rem; 
+      position: relative;
+      padding: 6.5rem 2rem 5rem 2rem;
       text-align: center;
       border-bottom: 1px solid var(--border-color);
       background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.95)), url('./hero-bg.jpg') center/cover no-repeat;
@@ -54,19 +54,19 @@
 
     .hero-content {
       position: relative;
-      z-index: 3; 
+      z-index: 3;
     }
 
-    .hero h1 { font-size: 3.3rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.15; max-width: 880px; margin-left: auto; margin-right: auto; }
+    .hero h1 { font-size: 3.2rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.15; max-width: 920px; margin-left: auto; margin-right: auto; }
     .hero h1 span { color: var(--accent-gold); }
-    .hero p { color: var(--text-muted); font-size: 1.2rem; max-width: 650px; margin: 0 auto 2rem auto; }
+    .hero p { color: var(--text-muted); font-size: 1.18rem; max-width: 700px; margin: 0 auto 2rem auto; }
     .hero-btn {
       background: var(--accent-green); color: #fff; border: none; padding: 1rem 2rem;
       border-radius: 8px; font-weight: 700; font-size: 1.1rem; cursor: pointer; transition: background 0.2s; margin-bottom: 4rem;
     }
     .hero-btn:hover { background: #059669; }
 
-    /* Feature Boxes (3 Columns) */
+    /* Feature Boxes (3x2 Grid) */
     .feature-boxes {
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; max-width: 1150px; margin: 0 auto; text-align: left;
     }
@@ -76,8 +76,8 @@
       padding: 2rem; border-radius: 12px; transition: transform 0.2s;
     }
     .feature-box:hover { transform: translateY(-5px); border-color: var(--accent-gold); }
-    .feature-box h3 { color: var(--accent-gold); font-size: 1.4rem; margin-bottom: 1rem; }
-    .feature-box p { color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; }
+    .feature-box h3 { color: var(--accent-gold); font-size: 1.35rem; margin-bottom: 0.85rem; }
+    .feature-box p { color: var(--text-muted); font-size: 0.96rem; line-height: 1.6; }
 
     /* --- ABOUT SECTION --- */
     .about-container { max-width: 800px; margin: 4rem auto; padding: 0 2rem; text-align: center; }
@@ -88,7 +88,7 @@
     .brands-container { max-width: 1200px; margin: 4rem auto; padding: 0 2rem; text-align: center; }
     .brands-container h2 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--accent-gold); }
     .brands-container p { color: var(--text-muted); margin-bottom: 3rem; font-size: 1.1rem; }
-    
+
     .brand-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; }
     .brand-card {
       background: #ffffff; border-radius: 12px; height: 180px;
@@ -99,7 +99,7 @@
     .brand-image-wrapper { height: 80px; width: 100%; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
     .brand-card img { max-width: 100%; max-height: 100%; object-fit: contain; }
     .brand-label { color: var(--bg-dark); font-weight: 700; font-size: 1rem; text-align: center; }
-    
+
     /* Fallback Text if image breaks */
     .brand-fallback { display: none; font-weight: 800; font-size: 1.4rem; color: var(--bg-dark); text-align: center; }
 
@@ -107,7 +107,7 @@
     .contact-container { max-width: 1000px; margin: 4rem auto; padding: 0 2rem; }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
     @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; gap: 2rem; } }
-    
+
     .contact-info h2 { font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--accent-gold); }
     .contact-info p { color: var(--text-muted); margin-bottom: 2rem; }
     .info-block { margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 1rem; }
@@ -152,26 +152,38 @@
   <!-- HOME PAGE -->
   <main id="home" class="page-section active">
     <section class="hero">
-      
+
       <!-- Hero Content -->
       <div class="hero-content">
-        <h1>Grocery, Beauty & Wellness Essentials <span>Curated Daily</span></h1>
-        <p>Elevating your daily routine with the finest pantry staples, clean skincare and personal care, and thoughtfully crafted household goods.</p>
+        <h1>Everyday Essentials for Home, Family & Daily Life — <span>Curated Daily</span></h1>
+        <p>Your one-stop retail destination for shelf-stable pantry staples, clean personal care, household goods, wholesome pet food, creative toys, and practical office supplies.</p>
         <button class="hero-btn" onclick="switchPage('brands')">Explore Our Selection</button>
 
-        <!-- Feature Boxes -->
+        <!-- Feature Boxes (6 Categories) -->
         <div class="feature-boxes">
           <div class="feature-box">
             <h3>Curated Grocery</h3>
-            <p>We source the finest shelf-stable pantry essentials. From single-origin olive oils and artisan pastas to vibrant spices, grains, and specialty snacks, every item is selected for superior quality and taste.</p>
+            <p>We source reliable shelf-stable pantry essentials—from single-origin olive oils and artisan pastas to spices, grains, and specialty snacks selected for everyday quality.</p>
           </div>
           <div class="feature-box">
             <h3>Beauty & Personal Care</h3>
-            <p>Discover boutique skincare, restorative haircare, and daily wellness staples. We partner with clean, results-driven brands formulated with safe, effective ingredients for everyday self-care.</p>
+            <p>Discover clean skincare, restorative haircare, and daily wellness staples from independent brands formulated with safe, effective ingredients for everyday self-care.</p>
           </div>
           <div class="feature-box">
             <h3>Household Essentials</h3>
-            <p>Elevate your home routines with our collection of high-end, low-toxicity home care goods. Thoughtfully crafted, beautifully designed products that bring everyday quality to your living space.</p>
+            <p>Elevate daily routines with dependable, low-toxicity home care products and practical household goods designed to keep living spaces clean and organized.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Pet Food & Care</h3>
+            <p>Nutritious, thoughtfully sourced pet food, natural treats, and durable play accessories that keep dogs and cats healthy, active, and happy.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Toys & Creative Play</h3>
+            <p>Engaging wooden toys, puzzles, building sets, and family games that spark imagination, hands-on learning, and screen-free fun.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Office & Workspace</h3>
+            <p>Clean notebooks, planners, desk organizers, and everyday stationery built to bring order and focus to home offices and busy workspaces.</p>
           </div>
         </div>
       </div>
@@ -183,9 +195,9 @@
     <section class="about-container">
       <h2>Our Story</h2>
       <div class="about-text">
-        <p>Established in 2026, The Daily Basket was born out of a simple desire: to make boutique pantry staples, clean beauty and personal care, and high-end household products accessible to customers across Canada. We believe that the items you reach for every day—from the oil you cook with to the skincare and home goods on your shelf—should bring dependable quality to your routine.</p>
+        <p>Established in 2026, The Daily Basket was built as a versatile Canadian everyday-goods retailer bringing together shelf-stable pantry staples, clean beauty and personal care, household goods, pet nutrition, creative toys, and office essentials under one roof.</p>
         <br>
-        <p>We focus on shelf-stable grocery, clean beauty, haircare, wellness, and home essentials, partnering with trusted distributors and independent producers who prioritize ingredient integrity, safety, and craftsmanship over mass-market filler.</p>
+        <p>We operate as an all-round retail partner across everyday categories, working with trusted distributors and independent producers who value product integrity, practical utility, and consistent supply for homes and workspaces across Canada.</p>
       </div>
     </section>
   </main>
@@ -193,9 +205,9 @@
   <!-- BRANDS PAGE -->
   <main id="brands" class="page-section">
     <div class="brands-container">
-      <h2>Curated Artisan & Boutique Brands</h2>
-      <p>Discover our selection of specialty pantry staples, clean beauty & personal care, and household essentials.</p>
-      
+      <h2>Curated Retail & Specialty Brands</h2>
+      <p>Discover our selection across pantry, beauty & personal care, household, pet, toy, and office essentials.</p>
+
       <div class="brand-grid">
         <!-- Beauty, Haircare & Personal Wellness Brands -->
         <div class="brand-card">
@@ -241,7 +253,7 @@
           <div class="brand-label">CND Nail Care</div>
         </div>
 
-        <!-- Existing Pantry & Household Brands -->
+        <!-- Pantry & Household Brands -->
         <div class="brand-card">
           <div class="brand-image-wrapper">
             <img src="https://api.companyenrich.com/logo/brightland.co" alt="Brightland" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
@@ -354,6 +366,75 @@
           <span class="brand-fallback">Graza</span>
           <div class="brand-label">Graza</div>
         </div>
+
+        <!-- Pet Food & Care Brands -->
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/openfarmpet.com" alt="Open Farm" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Open Farm</span>
+          <div class="brand-label">Open Farm</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/boccesbakery.com" alt="Bocce's Bakery" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Bocce's Bakery</span>
+          <div class="brand-label">Bocce's Bakery</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/westpaw.com" alt="West Paw" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">West Paw</span>
+          <div class="brand-label">West Paw</div>
+        </div>
+
+        <!-- Toys & Creative Play Brands -->
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/hape.com" alt="Hape" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Hape</span>
+          <div class="brand-label">Hape Toys</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/eeboo.com" alt="eeBoo" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">eeBoo</span>
+          <div class="brand-label">eeBoo</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/plus-plus.com" alt="Plus-Plus" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Plus-Plus</span>
+          <div class="brand-label">Plus-Plus</div>
+        </div>
+
+        <!-- Office & Stationery Brands -->
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/riflepaperco.com" alt="Rifle Paper Co." onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Rifle Paper Co.</span>
+          <div class="brand-label">Rifle Paper Co.</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/leuchtturm1917.com" alt="Leuchtturm1917" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Leuchtturm1917</span>
+          <div class="brand-label">Leuchtturm1917</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-image-wrapper">
+            <img src="https://api.companyenrich.com/logo/poketo.com" alt="Poketo" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='block';">
+          </div>
+          <span class="brand-fallback">Poketo</span>
+          <div class="brand-label">Poketo</div>
+        </div>
       </div>
     </div>
   </main>
@@ -362,12 +443,12 @@
   <main id="contact" class="page-section">
     <div class="contact-container">
       <div class="contact-grid">
-        
+
         <!-- Info Column -->
         <div class="contact-info">
           <h2>Get in Touch</h2>
           <p>Whether you're a customer with a question or a brand or distributor looking for a retail partner in Toronto, we would love to hear from you.</p>
-          
+
           <div class="info-block">
             <div class="info-icon">📍</div>
             <div class="info-text">
@@ -406,15 +487,15 @@
         <!-- Form Column -->
         <form class="contact-form" name="contact" method="POST" data-netlify="true" onsubmit="submitForm(event)">
           <div id="success-msg" class="success-msg">Message sent successfully! We will get back to you soon.</div>
-          
+
           <!-- Hidden input required by Netlify for AJAX routing -->
           <input type="hidden" name="form-name" value="contact" />
-          
+
           <div class="form-group">
             <label>Name</label>
             <input type="text" name="name" required placeholder="Your Name or Company" />
           </div>
-          
+
           <div class="form-group">
             <label>Email Address</label>
             <input type="email" name="email" required placeholder="you@example.com" />
@@ -429,12 +510,12 @@
               <option value="distributor">Distributor / Wholesale Supplier</option>
             </select>
           </div>
-          
+
           <div class="form-group">
             <label>Message</label>
             <textarea name="message" rows="4" required placeholder="How can we help you?"></textarea>
           </div>
-          
+
           <button type="submit" class="submit-btn">Send Message</button>
         </form>
 
@@ -457,18 +538,18 @@
       document.querySelectorAll('nav a').forEach(link => {
         link.classList.remove('active');
       });
-      
+
       document.getElementById(pageId).classList.add('active');
-      
+
       const activeLink = document.getElementById('nav-' + pageId);
       if (activeLink) activeLink.classList.add('active');
-      
+
       window.scrollTo(0, 0);
     }
 
     function submitForm(e) {
       e.preventDefault();
-      
+
       let myForm = e.target;
       let formData = new FormData(myForm);
 
@@ -480,7 +561,7 @@
       .then(() => {
         document.getElementById('success-msg').style.display = 'block';
         myForm.reset();
-        
+
         setTimeout(() => {
           document.getElementById('success-msg').style.display = 'none';
         }, 5000);
